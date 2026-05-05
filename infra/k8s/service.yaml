@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: mystifying-heyrovsky-5b2907cc6a-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: mystifying-heyrovsky-5b2907cc6a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
